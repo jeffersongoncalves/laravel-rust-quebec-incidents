@@ -2,6 +2,10 @@
 
 # Laravel Rust Quebec Incidents
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-quebec-incidents?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec-incidents/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-quebec-incidents/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec-incidents/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-quebec-incidents?style=flat-square)](LICENSE.md)
+
 Quebec Law 25 confidentiality incidents (ss. 3.5 to 3.8, Regulation respecting confidentiality incidents) for [Laravel for Rust](https://laravel.com/rust): enter every incident in the register, assess the risk of serious injury, notify the Commission d'accès à l'information (CAI) and the persons concerned, or give a public notice, or defer the persons' notice during an investigation, list what is past your own notice target and keep each entry for 5 years.
 
 Rust port of [jeffersongoncalves/laravel-quebec-incidents](https://github.com/jeffersongoncalves/laravel-quebec-incidents).
