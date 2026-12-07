@@ -1,0 +1,17 @@
+[package]
+name = "laravel-rust-quebec-incidents"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Quebec Law 25 confidentiality incidents for Laravel for Rust: register, risk of serious injury, CAI and persons notices, public notice or deferral, overdue checks, 5-year keeping"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-quebec-incidents"
+keywords = ["laravel", "quebec", "law-25", "incident", "privacy"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
