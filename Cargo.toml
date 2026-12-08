@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-quebec-incidents"
+name = "jeffersongoncalves-laravel-rust-quebec-incidents"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Quebec Law 25 confidentiality incidents for Laravel for Rust: reg
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-quebec-incidents"
 keywords = ["laravel", "quebec", "law-25", "incident", "privacy"]
+
+[lib]
+name = "laravel_rust_quebec_incidents"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
