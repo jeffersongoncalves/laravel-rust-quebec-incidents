@@ -18,7 +18,7 @@ Rust port of [jeffersongoncalves/laravel-quebec-incidents](https://github.com/je
 
 ```toml
 [dependencies]
-laravel-rust-quebec-incidents = { git = "https://github.com/jeffersongoncalves/laravel-rust-quebec-incidents" }
+laravel-rust-quebec-incidents = "0.1"
 ```
 
 ```rust
